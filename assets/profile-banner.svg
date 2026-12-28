@@ -1,7 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
-<title id="title">Jagriti Yadav — Applied AI and ML Engineering</title><desc id="desc">A navy and teal technical portfolio banner with a connected graph motif.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071522"/><stop offset="1" stop-color="#102e3e"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#88b5bc" stroke-opacity=".07"/></pattern><linearGradient id="accent"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs>
-<rect width="1200" height="310" rx="22" fill="url(#bg)"/><rect width="1200" height="310" rx="22" fill="url(#grid)"/><rect x="42" y="44" width="6" height="220" rx="3" fill="url(#accent)"/>
-<g font-family="Segoe UI,Arial,sans-serif"><text x="72" y="82" fill="#8fe5d8" font-size="17" font-weight="600" letter-spacing="3">APPLIED AI  /  SOFTWARE ENGINEERING</text><text x="70" y="152" fill="#f2f8fc" font-size="62" font-weight="700" letter-spacing="-2">Jagriti Yadav</text><text x="74" y="195" fill="#bdd0dd" font-size="24">B.Tech CSE (AI) · Research &amp; practical ML systems</text><text x="74" y="248" fill="#8fe5d8" font-size="17" font-weight="600">Computer Vision   /   Graph ML   /   RAG   /   Agentic AI</text></g>
-<g transform="translate(850 48)" fill="none" stroke-linecap="round"><circle cx="145" cy="106" r="98" stroke="#3a6473" stroke-dasharray="3 7"/><circle cx="145" cy="106" r="65" stroke="#376771" opacity=".7"/><g stroke="#56d6c3" stroke-opacity=".65" stroke-width="2"><path d="M145 106L48 52 89 160 145 106 233 43 268 137 145 106 219 190 89 160 48 52 145 10 233 43"/><path d="M89 160L145 10M233 43L219 190M268 137L219 190"/></g><g fill="#113c48" stroke="#5eead4" stroke-width="2"><circle cx="48" cy="52" r="8"/><circle cx="89" cy="160" r="12"/><circle cx="233" cy="43" r="9"/><circle cx="268" cy="137" r="7"/><circle cx="219" cy="190" r="11"/><circle cx="145" cy="10" r="6"/></g><circle cx="145" cy="106" r="25" fill="#123a46" stroke="#5eead4" stroke-width="3"/><circle cx="145" cy="106" r="9" fill="#5eead4"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Jagriti Yadav — Applied AI and Software Engineering</title>
+<desc id="desc">A retro cream and cherry-red editorial banner with playful geometric shapes and a stylized connected-node illustration.</desc>
+<defs>
+  <clipPath id="frame"><rect x="0" y="0" width="1200" height="330" rx="24"/></clipPath>
+  <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#9c332b" opacity=".12"/></pattern>
+  <pattern id="checker" width="32" height="32" patternUnits="userSpaceOnUse"><path fill="#b82d32" d="M0 0h16v16H0zM16 16h16v16H16z"/></pattern>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="330" fill="#fff3de"/>
+  <rect width="1200" height="330" fill="url(#dots)"/>
+  <path d="M850 -25H1200V330H786Q870 260 826 169T850-25Z" fill="#bd3035"/>
+  <path d="M0 313H1200" stroke="#b82d32" stroke-width="1.5" stroke-dasharray="4 7" opacity=".42"/>
+  <rect x="18" y="18" width="1164" height="294" rx="15" fill="none" stroke="#a62b2d" stroke-width="1.5" opacity=".55"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(57 45)">
+      <rect width="378" height="32" rx="16" fill="#b82d32"/>
+      <text x="189" y="21" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="2" fill="#fff3de">APPLIED AI / SOFTWARE ENGINEERING</text>
+    </g>
+    <text x="53" y="160" fill="#9d242b" font-size="79" font-weight="900" letter-spacing="-4">Jagriti Yadav</text>
+    <path d="M59 175Q280 180 518 173" fill="none" stroke="#b82d32" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="59" y="215" font-size="24" font-weight="600" fill="#38291f">B.Tech CSE (AI) · Research &amp; practical ML systems</text>
+    <g font-size="14" font-weight="700" text-anchor="middle" fill="#92292d">
+      <rect x="58" y="249" width="155" height="32" rx="16" stroke="#b82d32" fill="#ffead1"/><text x="135.5" y="269.5">Computer Vision</text>
+      <rect x="224" y="249" width="111" height="32" rx="16" stroke="#b82d32" fill="#ffead1"/><text x="279.5" y="269.5">Graph ML</text>
+      <rect x="346" y="249" width="76" height="32" rx="16" stroke="#b82d32" fill="#ffead1"/><text x="384" y="269.5">RAG</text>
+      <rect x="433" y="249" width="116" height="32" rx="16" stroke="#b82d32" fill="#ffead1"/><text x="491" y="269.5">Agentic AI</text>
+    </g>
+  </g>
+  <path d="M749 47l7 16 17 7-17 7-7 17-7-17-17-7 17-7Z" fill="#b82d32"/>
+  <path d="M1118 44l7 17 17 7-17 7-7 17-7-17-17-7 17-7Z" fill="#fff3de"/>
+  <path d="M869 260l5 13 13 5-13 5-5 13-5-13-13-5 13-5Z" fill="#ffe9c7"/>
+  <g transform="translate(987 159) rotate(-12)">
+     <circle r="105" fill="#8f2028" opacity=".7" transform="translate(7 7)"/>
+     <circle r="105" fill="#ffdfac" stroke="#fff3de" stroke-width="3"/>
+     <circle r="91" fill="none" stroke="#a42a2b" stroke-dasharray="2 7" stroke-width="1.5"/>
+     <ellipse rx="118" ry="41" transform="rotate(-30)" fill="none" stroke="#93252d" stroke-width="2.5"/>
+     <ellipse rx="118" ry="41" transform="rotate(55)" fill="none" stroke="#93252d" stroke-width="2.5"/>
+     <g fill="#a62b31" stroke="#ffdfac" stroke-width="3"><circle cx="-76" cy="-50" r="9"/><circle cx="81" cy="-39" r="10"/><circle cx="-78" cy="47" r="9"/><circle cx="70" cy="59" r="9"/><circle cx="0" cy="-83" r="7"/></g>
+     <circle r="41" fill="#b82d32" stroke="#fff3de" stroke-width="3"/>
+     <path d="M-23 0H23M0-23V23M-16-16 16 16M-16 16 16-16" stroke="#fff3de" stroke-width="3" stroke-linecap="round"/>
+     <circle r="11" fill="#fff3de"/>
+  </g>
+  <rect x="1135" y="263" width="65" height="67" fill="url(#checker)"/>
+  <rect x="0" y="0" width="32" height="32" fill="url(#checker)"/>
+</g></svg>
