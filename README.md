@@ -154,7 +154,7 @@ Selected web projects: [**CSITM Website**](https://github.com/iamjagritiyadav/cs
 
 - [**DSA Practice**](https://github.com/iamjagritiyadav/DSA-Practice) — algorithmic problem-solving.
 - [**Python Practice**](https://github.com/iamjagritiyadav/Python---freecodecamp) — structured Python learning and revision.
-- [**All repositories**](https://github.com/iamjagritiyadav/iamjagritiyadav) — personal profile source; browse the full repository collection [here](https://github.com/iamjagritiyadav?tab=repositories).
+- [Browse all repositories](https://github.com/iamjagritiyadav?tab=repositories).
 
 ---
 
