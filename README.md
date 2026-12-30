@@ -56,9 +56,8 @@ An end-to-end machine learning research project comparing **XGBoost, GCN and dir
 ### Computer vision
 
 - [**Plant Sight**](https://github.com/iamjagritiyadav/Plant-Sight) — YOLO-based crop disease detection with a farmer-focused interface. [Demo](https://plant-sight.streamlit.app/)
-- [**Hand Gesture Recognition**](https://github.com/iamjagritiyadav/hand-gesture-recognition-cnn) — CNN classification of ten hand gestures.
-- [**Emotion Detection**](https://github.com/iamjagritiyadav/Emotion-detection-YOLOv12) — Image-based facial expression recognition with YOLOv12.
-
+- [**GestureOS**](https://github.com/iamjagritiyadav/hand-gesture-recognition-cnn) — CNN classification of ten hand gestures.
+- 
 ### Generative AI & retrieval systems
 
 - [**Smart Context Engine**](https://github.com/iamjagritiyadav/Smart-Context-Engine) — Asynchronous document ingestion, semantic retrieval and context-grounded AI responses.
